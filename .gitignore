@@ -1,0 +1,14 @@
+venv/
+.venv/
+Backend/venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+Backend/data/chroma/
+.pytest_cache/
+.vscode/
+.DS_Store
+Thumbs.db
+Backend/data/pdfs/*.pdf
+Backend/eval/llm_cache*.json

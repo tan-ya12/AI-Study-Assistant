@@ -1,0 +1,578 @@
+[
+  {
+    "id": 1,
+    "question": "What does clustering organize data into, and what similarity properties should the clusters have?",
+    "type": "factual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      1
+    ],
+    "reference_answer": "Clustering organizes data into clusters with high intra-cluster similarity and low inter-cluster similarity."
+  },
+  {
+    "id": 2,
+    "question": "Why is clustering called an unsupervised learning technique?",
+    "type": "factual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      5
+    ],
+    "reference_answer": "Because there is no teacher providing examples with their labels."
+  },
+  {
+    "id": 3,
+    "question": "What is the technique for choosing the number of clusters by looking at the objective function plot called?",
+    "type": "factual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      47
+    ],
+    "reference_answer": "Knee finding or elbow finding, where an abrupt change in the objective function (at k = 2 in the example) suggests the number of clusters."
+  },
+  {
+    "id": 4,
+    "question": "What are the steps of the k-means algorithm?",
+    "type": "factual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      38,
+      39
+    ],
+    "reference_answer": "Decide K, initialize K centers, assign each object to the nearest center, re-estimate the centers as the average of members, and repeat until no object changes membership."
+  },
+  {
+    "id": 5,
+    "question": "What is the time complexity of k-means?",
+    "type": "factual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      41
+    ],
+    "reference_answer": "O(tkn), where n is the number of objects, k the number of clusters and t the number of iterations."
+  },
+  {
+    "id": 6,
+    "question": "How does bottom-up agglomerative hierarchical clustering build its clusters?",
+    "type": "conceptual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      14,
+      16,
+      17,
+      18,
+      19
+    ],
+    "reference_answer": "It starts with each item in its own cluster, repeatedly finds the best pair of clusters to merge into a new cluster, and continues until all clusters are fused together."
+  },
+  {
+    "id": 7,
+    "question": "How is the distance between two clusters computed in single link clustering?",
+    "type": "conceptual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "reference_answer": "It is the distance between the two closest members, one from each cluster, i.e. the minimum pairwise distance."
+  },
+  {
+    "id": 8,
+    "question": "What does k-means optimize and what is that quantity also called?",
+    "type": "conceptual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      40
+    ],
+    "reference_answer": "It optimizes high intra-cluster similarity by minimizing the average distance to members of the same cluster, which is equivalent to the squared error."
+  },
+  {
+    "id": 9,
+    "question": "How can a dendrogram be used to detect outliers?",
+    "type": "conceptual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      30
+    ],
+    "reference_answer": "A single isolated branch suggests a data point that is very different from all the others."
+  },
+  {
+    "id": 10,
+    "question": "Why must the user specify the number of clusters K for partitional clustering?",
+    "type": "conceptual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      32
+    ],
+    "reference_answer": "Because each instance is placed in exactly one of K non-overlapping clusters and the output is only one set of clusters."
+  },
+  {
+    "id": 11,
+    "question": "How can clustering genes be useful in microarray analysis?",
+    "type": "conceptual",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      3,
+      31
+    ],
+    "reference_answer": "Microarrays measure gene activity under different conditions, and clustering genes can help determine new functions for unknown genes."
+  },
+  {
+    "id": 12,
+    "question": "How do partitional and hierarchical clustering algorithms differ?",
+    "type": "comparison",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      13
+    ],
+    "reference_answer": "Partitional algorithms construct various partitions and evaluate them by a criterion, while hierarchical algorithms create a hierarchical decomposition of the objects (bottom up or top down)."
+  },
+  {
+    "id": 13,
+    "question": "How do single link and complete link cluster distances differ?",
+    "type": "comparison",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      20,
+      25
+    ],
+    "reference_answer": "Single link uses the two closest members and can give long, skinny clusters; complete link uses the two farthest members and gives tight clusters."
+  },
+  {
+    "id": 14,
+    "question": "Compare hierarchical clustering and k-means in terms of running time and input parameters.",
+    "type": "comparison",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      42
+    ],
+    "reference_answer": "Hierarchical clustering takes naively O(N^3) and needs no input parameters; k-means is the fastest (each iteration linear) and needs K, the number of clusters."
+  },
+  {
+    "id": 15,
+    "question": "What is the objective function value when k = 2 in the elbow example?",
+    "type": "keyword",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      45
+    ],
+    "reference_answer": "173.1"
+  },
+  {
+    "id": 16,
+    "question": "How many possible dendrograms exist for 10 leaves?",
+    "type": "keyword",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      14
+    ],
+    "reference_answer": "34,459,425"
+  },
+  {
+    "id": 17,
+    "question": "Which cluster distance measure is described as the most widely used and robust against noise?",
+    "type": "keyword",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      26
+    ],
+    "reference_answer": "Average link, where the cluster distance is the average distance of all pairs."
+  },
+  {
+    "id": 18,
+    "question": "Why can k-means not be applied directly to categorical attributes?",
+    "type": "paraphrased",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      41
+    ],
+    "reference_answer": "K-means is applicable only when a mean is defined, which is a problem for categorical data."
+  },
+  {
+    "id": 19,
+    "question": "Can the same set of objects be grouped in more than one valid way?",
+    "type": "paraphrased",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      8
+    ],
+    "reference_answer": "Yes, clustering is subjective: the same characters can be grouped as a family, school employees, or by gender."
+  },
+  {
+    "id": 20,
+    "question": "Is there a definitive way to determine the right number of clusters?",
+    "type": "paraphrased",
+    "expected_doc": "clustering 2_module 3.pdf",
+    "expected_pages": [
+      43,
+      47
+    ],
+    "reference_answer": "No, it is an unsolved problem in general, but approximate methods exist such as elbow finding on the objective function."
+  },
+  {
+    "id": 21,
+    "question": "What is the difference between bandwidth and throughput?",
+    "type": "factual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      1,
+      2,
+      17,
+      18,
+      33,
+      34
+    ],
+    "reference_answer": "Bandwidth is the theoretical capacity of a link, while throughput is the amount of useful data actually transferred over a period of time."
+  },
+  {
+    "id": 22,
+    "question": "What are the steps of the TCP three-way handshake?",
+    "type": "factual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      5,
+      6,
+      21,
+      22,
+      37,
+      38
+    ],
+    "reference_answer": "The client sends SYN, the server replies SYN-ACK, and the client sends ACK."
+  },
+  {
+    "id": 23,
+    "question": "How many bits are in an IPv4 address and an IPv6 address?",
+    "type": "factual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      7,
+      8,
+      23,
+      24,
+      39,
+      40
+    ],
+    "reference_answer": "IPv4 uses 32-bit addresses and IPv6 uses 128-bit addresses."
+  },
+  {
+    "id": 24,
+    "question": "Which DNS record types map names to IPv4 addresses, IPv6 addresses and mail servers?",
+    "type": "factual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      11,
+      12,
+      27,
+      28,
+      43,
+      44
+    ],
+    "reference_answer": "A records map to IPv4, AAAA to IPv6 and MX to mail servers."
+  },
+  {
+    "id": 25,
+    "question": "What do HTTP 2xx, 4xx and 5xx status codes indicate?",
+    "type": "factual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      13,
+      14,
+      29,
+      30,
+      45,
+      46
+    ],
+    "reference_answer": "2xx indicates success, 4xx indicates client-side request problems and 5xx indicates server-side failures."
+  },
+  {
+    "id": 26,
+    "question": "What are the seven layers of the OSI model?",
+    "type": "factual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      3,
+      4,
+      19,
+      20,
+      35,
+      36
+    ],
+    "reference_answer": "Physical, data link, network, transport, session, presentation and application."
+  },
+  {
+    "id": 27,
+    "question": "When is UDP a better choice than TCP?",
+    "type": "conceptual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      5,
+      6,
+      21,
+      22,
+      37,
+      38
+    ],
+    "reference_answer": "When low latency matters more than guaranteed delivery, or when reliability is implemented by the application itself, e.g. DNS queries, streaming, online games and real-time communication."
+  },
+  {
+    "id": 28,
+    "question": "How does DNS resolution work, and which servers can be involved?",
+    "type": "conceptual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      11,
+      12,
+      27,
+      28,
+      43,
+      44
+    ],
+    "reference_answer": "A resolver queries cached or authoritative information; resolution can involve a recursive resolver, root name servers, TLD servers and authoritative name servers."
+  },
+  {
+    "id": 29,
+    "question": "What protections does TLS provide for HTTPS?",
+    "type": "conceptual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      13,
+      14,
+      29,
+      30,
+      45,
+      46
+    ],
+    "reference_answer": "Encryption, integrity protection and server authentication through certificates."
+  },
+  {
+    "id": 30,
+    "question": "What are the trade-offs between static and dynamic routing?",
+    "type": "conceptual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      9,
+      10,
+      25,
+      26,
+      41,
+      42
+    ],
+    "reference_answer": "Static routing is simple and predictable in small networks but hard to maintain as they grow; dynamic routing protocols exchange information and adapt to topology changes."
+  },
+  {
+    "id": 31,
+    "question": "Why is the principle of least privilege important in network security?",
+    "type": "conceptual",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      15,
+      16,
+      31,
+      32,
+      47,
+      48
+    ],
+    "reference_answer": "Users and services should receive only the permissions required for their tasks."
+  },
+  {
+    "id": 32,
+    "question": "How does a local area network differ from a wide area network?",
+    "type": "comparison",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      1,
+      2,
+      17,
+      18,
+      33,
+      34
+    ],
+    "reference_answer": "A LAN covers a limited area such as a room, building, laboratory or campus, while a WAN connects devices across cities, countries or continents."
+  },
+  {
+    "id": 33,
+    "question": "How does routing differ from switching?",
+    "type": "comparison",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      9,
+      10,
+      25,
+      26,
+      41,
+      42
+    ],
+    "reference_answer": "Routing moves packets between different IP networks, while switching forwards frames within a local network."
+  },
+  {
+    "id": 34,
+    "question": "What is the difference between authentication and authorization?",
+    "type": "comparison",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      15,
+      16,
+      31,
+      32,
+      47,
+      48
+    ],
+    "reference_answer": "Authentication verifies an identity, while authorization determines what that authenticated identity is allowed to access."
+  },
+  {
+    "id": 35,
+    "question": "What does /24 mean in CIDR notation?",
+    "type": "keyword",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      7,
+      8,
+      23,
+      24,
+      39,
+      40
+    ],
+    "reference_answer": "The prefix length indicating how many leading bits identify the network."
+  },
+  {
+    "id": 36,
+    "question": "What is NAT used for?",
+    "type": "keyword",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      7,
+      8,
+      23,
+      24,
+      39,
+      40
+    ],
+    "reference_answer": "Private IPv4 addresses used inside local networks are translated to public addresses through NAT."
+  },
+  {
+    "id": 37,
+    "question": "What does the DNS time-to-live value control?",
+    "type": "keyword",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      11,
+      12,
+      27,
+      28,
+      43,
+      44
+    ],
+    "reference_answer": "How long a resolver may retain cached information."
+  },
+  {
+    "id": 38,
+    "question": "Why might a link with very large capacity still give poor application performance?",
+    "type": "paraphrased",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      1,
+      2,
+      17,
+      18,
+      33,
+      34
+    ],
+    "reference_answer": "High latency or packet loss can cause poor application performance even with high bandwidth."
+  },
+  {
+    "id": 39,
+    "question": "Why can a name-lookup failure look like a general internet outage to users?",
+    "type": "paraphrased",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      11,
+      12,
+      27,
+      28,
+      43,
+      44
+    ],
+    "reference_answer": "Applications often depend on DNS before connecting, so DNS failures appear as general connectivity problems."
+  },
+  {
+    "id": 40,
+    "question": "Which transport protocol would suit an online game that prefers speed over guaranteed delivery?",
+    "type": "paraphrased",
+    "expected_doc": "computer_networks_rag_test.pdf",
+    "expected_pages": [
+      5,
+      6,
+      21,
+      22,
+      37,
+      38
+    ],
+    "reference_answer": "UDP, because it is connectionless with low overhead and can be preferred for low latency, e.g. online games."
+  },
+  {
+    "id": 41,
+    "question": "What is the capital city of Portugal?",
+    "type": "off_topic_unrelated",
+    "expected_doc": null,
+    "expected_pages": [],
+    "reference_answer": "NOT_FOUND"
+  },
+  {
+    "id": 42,
+    "question": "How long should I boil an egg for a soft yolk?",
+    "type": "off_topic_unrelated",
+    "expected_doc": null,
+    "expected_pages": [],
+    "reference_answer": "NOT_FOUND"
+  },
+  {
+    "id": 43,
+    "question": "Which cricket fielding position stands directly behind the batter?",
+    "type": "off_topic_unrelated",
+    "expected_doc": null,
+    "expected_pages": [],
+    "reference_answer": "NOT_FOUND"
+  },
+  {
+    "id": 44,
+    "question": "Why do leaves change color in autumn?",
+    "type": "off_topic_unrelated",
+    "expected_doc": null,
+    "expected_pages": [],
+    "reference_answer": "NOT_FOUND"
+  },
+  {
+    "id": 45,
+    "question": "How does DBSCAN use density to form clusters?",
+    "type": "off_topic_near_topic",
+    "expected_doc": null,
+    "expected_pages": [],
+    "reference_answer": "NOT_FOUND"
+  },
+  {
+    "id": 46,
+    "question": "How does the Expectation-Maximization algorithm fit a Gaussian Mixture Model?",
+    "type": "off_topic_near_topic",
+    "expected_doc": null,
+    "expected_pages": [],
+    "reference_answer": "NOT_FOUND"
+  },
+  {
+    "id": 47,
+    "question": "How does OSPF use Dijkstra's algorithm to compute shortest paths?",
+    "type": "off_topic_near_topic",
+    "expected_doc": null,
+    "expected_pages": [],
+    "reference_answer": "NOT_FOUND"
+  },
+  {
+    "id": 48,
+    "question": "Which cipher suites does TLS 1.3 support?",
+    "type": "off_topic_near_topic",
+    "expected_doc": null,
+    "expected_pages": [],
+    "reference_answer": "NOT_FOUND"
+  }
+]

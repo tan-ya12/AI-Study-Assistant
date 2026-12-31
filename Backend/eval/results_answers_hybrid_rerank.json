@@ -1,0 +1,1867 @@
+{
+  "retriever": "hybrid_rerank",
+  "answer_model": "qwen/qwen3-next-80b-a3b-instruct",
+  "judge_model": "meta-llama/llama-3.3-70b-instruct",
+  "failed_questions": 0,
+  "metrics_by_type": {
+    "comparison": {
+      "count": 6,
+      "faithfulness": 1.0,
+      "correctness": 1.0,
+      "abstention": null
+    },
+    "conceptual": {
+      "count": 11,
+      "faithfulness": 1.0,
+      "correctness": 0.990909090909091,
+      "abstention": null
+    },
+    "factual": {
+      "count": 11,
+      "faithfulness": 1.0,
+      "correctness": 1.0,
+      "abstention": null
+    },
+    "keyword": {
+      "count": 6,
+      "faithfulness": 1.0,
+      "correctness": 1.0,
+      "abstention": null
+    },
+    "off_topic_near_topic": {
+      "count": 4,
+      "faithfulness": 1.0,
+      "correctness": 0.0,
+      "abstention": 1.0
+    },
+    "off_topic_unrelated": {
+      "count": 4,
+      "faithfulness": 1.0,
+      "correctness": 0.0,
+      "abstention": 1.0
+    },
+    "paraphrased": {
+      "count": 6,
+      "faithfulness": 1.0,
+      "correctness": 0.8333333333333334,
+      "abstention": null
+    }
+  },
+  "question_results": [
+    {
+      "id": 1,
+      "type": "factual",
+      "question": "What does clustering organize data into, and what similarity properties should the clusters have?",
+      "answer": "Clustering organizes data into clusters such that there is high intra-cluster similarity and low inter-cluster similarity.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 1
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 4
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 12
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 1,
+          "distance": 0.24094265699386597
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 4,
+          "distance": 0.2305513620376587
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 12,
+          "distance": 0.3767229914665222
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 2,
+      "type": "factual",
+      "question": "Why is clustering called an unsupervised learning technique?",
+      "answer": "Clustering is called an unsupervised learning technique because we do not have a teacher that provides examples with their labels.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 5
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 4
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 1
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 5,
+          "distance": 0.2286139726638794
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 4,
+          "distance": 0.38095009326934814
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 1,
+          "distance": 0.33275550603866577
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 3,
+      "type": "factual",
+      "question": "What is the technique for choosing the number of clusters by looking at the objective function plot called?",
+      "answer": "The technique for choosing the number of clusters by looking at the objective function plot is called \"knee finding\" or \"elbow finding\".",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 47
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 28
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 41
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 47,
+          "distance": 0.2776394486427307
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 28,
+          "distance": 0.45457392930984497
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 41,
+          "distance": 0.346976637840271
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 4,
+      "type": "factual",
+      "question": "What are the steps of the k-means algorithm?",
+      "answer": "The steps of the k-means algorithm are:\n\n1. Decide on a value for K, the number of clusters.  \n2. Initialize the K cluster centers (randomly, if necessary).  \n3. Decide the class memberships of the N objects by assigning them to the nearest cluster center.  \n4. Re-estimate the K cluster centers, by assuming the memberships found above are correct.  \n5. Repeat steps 3 and 4 until none of the N objects changed membership in the last iteration.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 38
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 39
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 41
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 38,
+          "distance": 0.37654972076416016
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 39,
+          "distance": 0.3903781771659851
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 41,
+          "distance": 0.3564029335975647
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 5,
+      "type": "factual",
+      "question": "What is the time complexity of k-means?",
+      "answer": "The time complexity of k-means is O(tkn), where n is the number of objects, k is the number of clusters, and t is the number of iterations. Normally, k and t are much smaller than n. Each iteration is linear in time.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 42
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 41
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 40
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 42,
+          "distance": 0.4653475284576416
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 41,
+          "distance": 0.4033844470977783
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 40,
+          "distance": 0.38510292768478394
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 6,
+      "type": "conceptual",
+      "question": "How does bottom-up agglomerative hierarchical clustering build its clusters?",
+      "answer": "Bottom-up agglomerative hierarchical clustering starts with each item in its own cluster and repeatedly finds the best pair of clusters to merge into a new cluster. This process continues until all clusters are fused together.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 18
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 19
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 17
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 18,
+          "distance": 0.4584818482398987
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 19,
+          "distance": 0.4617202877998352
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 17,
+          "distance": 0.4616051912307739
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 7,
+      "type": "conceptual",
+      "question": "How is the distance between two clusters computed in single link clustering?",
+      "answer": "In single link clustering, the distance between two clusters is computed as the distance of the two closest members in each cluster.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 20
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 25
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 26
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 20,
+          "distance": 0.2555113434791565
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 25,
+          "distance": 0.24327492713928223
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 26,
+          "distance": 0.35007184743881226
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 8,
+      "type": "conceptual",
+      "question": "What does k-means optimize and what is that quantity also called?",
+      "answer": "K-means optimizes the average distance to members of the same cluster, which is twice the total distance to centers, also called squared error.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 40
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 41
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 38
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 40,
+          "distance": 0.46484750509262085
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 41,
+          "distance": 0.48183608055114746
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 38,
+          "distance": 0.6526833772659302
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 9,
+      "type": "conceptual",
+      "question": "How can a dendrogram be used to detect outliers?",
+      "answer": "A dendrogram can be used to detect outliers by identifying a single isolated branch, which is suggestive of a data point that is very different from all others.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 30
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 14
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 47
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 30,
+          "distance": 0.1524360179901123
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 14,
+          "distance": 0.48248612880706787
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 47,
+          "distance": 0.6774526238441467
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 10,
+      "type": "conceptual",
+      "question": "Why must the user specify the number of clusters K for partitional clustering?",
+      "answer": "The user must specify the number of clusters K for partitional clustering because it is a nonhierarchical method where each instance is placed in exactly one of K non-overlapping clusters, and the output consists of only one set of clusters. Therefore, the desired number of clusters must be provided in advance.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 32
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 41
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 38
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 32,
+          "distance": 0.22244477272033691
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 41,
+          "distance": 0.4750797748565674
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 38,
+          "distance": 0.5459448099136353
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 11,
+      "type": "conceptual",
+      "question": "How can clustering genes be useful in microarray analysis?",
+      "answer": "Clustering genes can help determine new functions for unknown genes in microarray analysis.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 3
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 31
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 4
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 3,
+          "distance": 0.2473781704902649
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 31,
+          "distance": 0.20172828435897827
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 4,
+          "distance": 0.3912225365638733
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 12,
+      "type": "comparison",
+      "question": "How do partitional and hierarchical clustering algorithms differ?",
+      "answer": "Partitional clustering algorithms construct a single set of non-overlapping clusters, requiring the user to specify the number of clusters K in advance, and each instance is assigned to exactly one cluster. In contrast, hierarchical clustering algorithms create a hierarchical decomposition of the objects without needing to specify the number of clusters beforehand, producing a structure that can be visualized as a tree. However, hierarchical clustering does not scale well and has higher time complexity, while partitional clustering provides a single, flat clustering solution.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 13
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 32
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 28
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 13,
+          "distance": 0.3132551908493042
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 32,
+          "distance": 0.4389931559562683
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 28,
+          "distance": 0.3583376407623291
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 13,
+      "type": "comparison",
+      "question": "How do single link and complete link cluster distances differ?",
+      "answer": "Single link cluster distance is defined as the distance between the two closest members in each cluster, which can potentially result in long and skinny clusters. In contrast, complete link cluster distance is defined as the distance between the two farthest members in each cluster, which tends to produce tighter clusters.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 20
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 25
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 27
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 20,
+          "distance": 0.33274519443511963
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 25,
+          "distance": 0.3562638759613037
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 27,
+          "distance": 0.4004737138748169
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 14,
+      "type": "comparison",
+      "question": "Compare hierarchical clustering and k-means in terms of running time and input parameters.",
+      "answer": "Hierarchical clustering has a naive running time of O(N³), while k-means is faster, with each iteration being linear in time complexity. For input parameters, hierarchical clustering requires none, whereas k-means requires specifying K, the number of clusters, in advance.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 42
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 41
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 38
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 42,
+          "distance": 0.261042058467865
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 41,
+          "distance": 0.34857094287872314
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 38,
+          "distance": 0.4754287004470825
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 15,
+      "type": "keyword",
+      "question": "What is the objective function value when k = 2 in the elbow example?",
+      "answer": "The objective function value when k = 2 is 173.1.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 47
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 45
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 44
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 47,
+          "distance": 0.35632747411727905
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 45,
+          "distance": 0.2927490472793579
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 44,
+          "distance": 0.329536497592926
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 16,
+      "type": "keyword",
+      "question": "How many possible dendrograms exist for 10 leaves?",
+      "answer": "34,459,425",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 14
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 30
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 43
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 14,
+          "distance": 0.4201697111129761
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 30,
+          "distance": 0.551505446434021
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 43,
+          "distance": 0.6367042064666748
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 17,
+      "type": "keyword",
+      "question": "Which cluster distance measure is described as the most widely used and robust against noise?",
+      "answer": "The cluster distance measure described as the most widely used and robust against noise is Average Link.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 26
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 20
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 25
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 26,
+          "distance": 0.21227997541427612
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 20,
+          "distance": 0.48978471755981445
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 25,
+          "distance": 0.5124094486236572
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 18,
+      "type": "paraphrased",
+      "question": "Why can k-means not be applied directly to categorical attributes?",
+      "answer": "K-means cannot be applied directly to categorical attributes because it requires the mean to be defined, and the mean is not meaningful for categorical data.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 41
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 40
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 42
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 41,
+          "distance": 0.5077836513519287
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 40,
+          "distance": 0.5260353088378906
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 42,
+          "distance": 0.6694916486740112
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 19,
+      "type": "paraphrased",
+      "question": "Can the same set of objects be grouped in more than one valid way?",
+      "answer": "I could not find the answer in the provided study material.",
+      "sources": [],
+      "retrieved_chunks": [],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": null
+    },
+    {
+      "id": 20,
+      "type": "paraphrased",
+      "question": "Is there a definitive way to determine the right number of clusters?",
+      "answer": "No, there is no definitive way to determine the right number of clusters. In general, this is an unsolved problem, although there are many approximate methods available.",
+      "sources": [
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 43
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 29
+        },
+        {
+          "doc": "clustering 2_module 3.pdf",
+          "page": 38
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 43,
+          "distance": 0.19701743125915527
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 29,
+          "distance": 0.11221134662628174
+        },
+        {
+          "doc_name": "clustering 2_module 3.pdf",
+          "page_number": 38,
+          "distance": 0.3409160375595093
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 21,
+      "type": "factual",
+      "question": "What is the difference between bandwidth and throughput?",
+      "answer": "Bandwidth describes the theoretical capacity of a communication link, whereas throughput represents the amount of useful data successfully transferred over a period of time.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 2
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 1
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 17
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 2,
+          "distance": 0.4611731767654419
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 1,
+          "distance": 0.4217582941055298
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 17,
+          "distance": 0.3628838062286377
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 22,
+      "type": "factual",
+      "question": "What are the steps of the TCP three-way handshake?",
+      "answer": "The steps of the TCP three-way handshake are:  \n1. A client sends a SYN segment.  \n2. The server responds with a SYN-ACK segment.  \n3. The client sends an ACK segment.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 21
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 5
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 21,
+          "distance": 0.33341312408447266
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 5,
+          "distance": 0.3683115839958191
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 5,
+          "distance": 0.45912104845046997
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 23,
+      "type": "factual",
+      "question": "How many bits are in an IPv4 address and an IPv6 address?",
+      "answer": "An IPv4 address uses 32-bit addresses, while an IPv6 address uses 128-bit addresses.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 7
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 39
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 23
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 7,
+          "distance": 0.3068143129348755
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 39,
+          "distance": 0.31863927841186523
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 23,
+          "distance": 0.3174426555633545
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 24,
+      "type": "factual",
+      "question": "Which DNS record types map names to IPv4 addresses, IPv6 addresses and mail servers?",
+      "answer": "The DNS record types that map names to IPv4 addresses, IPv6 addresses, and mail servers are:\n\n- A for IPv4 addresses  \n- AAAA for IPv6 addresses  \n- MX for mail servers",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 27
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 11
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 43
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 27,
+          "distance": 0.4789912700653076
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 11,
+          "distance": 0.47213661670684814
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 43,
+          "distance": 0.46127140522003174
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 25,
+      "type": "factual",
+      "question": "What do HTTP 2xx, 4xx and 5xx status codes indicate?",
+      "answer": "HTTP 2xx status codes generally indicate success, 4xx codes indicate client-side request problems, and 5xx codes indicate server-side failures.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 13
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 29
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 45
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 13,
+          "distance": 0.3067834973335266
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 29,
+          "distance": 0.3450883626937866
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 45,
+          "distance": 0.3749154806137085
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 26,
+      "type": "factual",
+      "question": "What are the seven layers of the OSI model?",
+      "answer": "The seven layers of the OSI model are: physical, data link, network, transport, session, presentation, and application.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 35
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 3
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 19
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 35,
+          "distance": 0.454029381275177
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 3,
+          "distance": 0.45406967401504517
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 19,
+          "distance": 0.4527689814567566
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 27,
+      "type": "conceptual",
+      "question": "When is UDP a better choice than TCP?",
+      "answer": "UDP is a better choice than TCP when reliability is implemented by the application itself, such as in DNS queries, streaming-related protocols, online games, and real-time communication, depending on the design. It is also preferred when lower protocol overhead is beneficial and the application can tolerate occasional packet loss without requiring guaranteed delivery or ordered transmission.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 21
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 5
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 21,
+          "distance": 0.4028279185295105
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 5,
+          "distance": 0.3653873801231384
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 5,
+          "distance": 0.3015378713607788
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 28,
+      "type": "conceptual",
+      "question": "How does DNS resolution work, and which servers can be involved?",
+      "answer": "DNS resolution works by translating human-readable domain names into information such as IP addresses. A DNS resolver queries authoritative or cached information to determine the required record. The resolution process can involve a recursive resolver, root name servers, top-level domain servers, and authoritative name servers. DNS uses caching to improve performance, with a time-to-live value determining how long cached information is retained.\n\nSource pages: 11, 27",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 11
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 27
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 11,
+          "distance": 0.237695574760437
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 27,
+          "distance": 0.237695574760437
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 11,
+          "distance": 0.3719360828399658
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 29,
+      "type": "conceptual",
+      "question": "What protections does TLS provide for HTTPS?",
+      "answer": "TLS provides encryption, integrity protection, and server authentication through certificates for HTTPS.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 29
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 13
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 29,
+          "distance": 0.3646342158317566
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 13,
+          "distance": 0.43449997901916504
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 13,
+          "distance": 0.4790615439414978
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 30,
+      "type": "conceptual",
+      "question": "What are the trade-offs between static and dynamic routing?",
+      "answer": "Static routing is simple and predictable in small environments but becomes difficult to maintain as networks grow. Dynamic routing protocols allow routers to exchange information and adapt to topology changes, making them more scalable and suitable for larger networks. However, dynamic routing introduces complexity and requires more resources due to the overhead of exchanging routing information and calculating paths based on metrics such as hop count, cost, bandwidth, or delay.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 9
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 25
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 9,
+          "distance": 0.2257448434829712
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 25,
+          "distance": 0.22483479976654053
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 9,
+          "distance": 0.4210895299911499
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.9,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 31,
+      "type": "conceptual",
+      "question": "Why is the principle of least privilege important in network security?",
+      "answer": "The principle of least privilege is important in network security because users and services should receive only the permissions required for their tasks. This minimizes the risk of unauthorized access or damage by limiting the scope of what each entity can do, thereby reducing potential attack surfaces.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 15
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 31
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 15,
+          "distance": 0.3727347254753113
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 31,
+          "distance": 0.3727313280105591
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 31,
+          "distance": 0.45092570781707764
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 32,
+      "type": "comparison",
+      "question": "How does a local area network differ from a wide area network?",
+      "answer": "A local area network generally covers a limited area such as a room, building, laboratory, or campus, while a wide area network can connect devices across cities, countries, or continents.\n\nSource pages: 17, 33, 2",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 17
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 33
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 2
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 17,
+          "distance": 0.4477474093437195
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 33,
+          "distance": 0.4532458186149597
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 2,
+          "distance": 0.457422137260437
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 33,
+      "type": "comparison",
+      "question": "How does routing differ from switching?",
+      "answer": "Routing generally moves packets between different IP networks, while switching commonly forwards frames within a local network.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 10
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 9
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 25
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 10,
+          "distance": 0.3825768232345581
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 9,
+          "distance": 0.3322772979736328
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 25,
+          "distance": 0.3456704020500183
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 34,
+      "type": "comparison",
+      "question": "What is the difference between authentication and authorization?",
+      "answer": "Authentication verifies an identity, while authorization determines what an authenticated identity is allowed to access.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 31
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 15
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 47
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 31,
+          "distance": 0.6114492416381836
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 15,
+          "distance": 0.6235701441764832
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 47,
+          "distance": 0.6272286176681519
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 35,
+      "type": "keyword",
+      "question": "What does /24 mean in CIDR notation?",
+      "answer": "In CIDR notation, /24 indicates that the first 24 leading bits of the IP address identify the network portion.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 23
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 7
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 39
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 23,
+          "distance": 0.5570957660675049
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 7,
+          "distance": 0.561396598815918
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 39,
+          "distance": 0.4881943464279175
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 36,
+      "type": "keyword",
+      "question": "What is NAT used for?",
+      "answer": "NAT is used to translate private IPv4 address ranges, commonly used inside local networks, to public addresses.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 7
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 23
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 7,
+          "distance": 0.5568442344665527
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 23,
+          "distance": 0.5223126411437988
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 7,
+          "distance": 0.6144253611564636
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 37,
+      "type": "keyword",
+      "question": "What does the DNS time-to-live value control?",
+      "answer": "The DNS time-to-live value controls how long a resolver may retain cached information.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 27
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 11
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 27,
+          "distance": 0.45951783657073975
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 11,
+          "distance": 0.4601355791091919
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 11,
+          "distance": 0.4353303909301758
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 38,
+      "type": "paraphrased",
+      "question": "Why might a link with very large capacity still give poor application performance?",
+      "answer": "A link with very large capacity might still give poor application performance when latency or packet loss is high.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 33
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 17
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 2
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 33,
+          "distance": 0.6677861213684082
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 17,
+          "distance": 0.6752315759658813
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 2,
+          "distance": 0.5335942506790161
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 39,
+      "type": "paraphrased",
+      "question": "Why can a name-lookup failure look like a general internet outage to users?",
+      "answer": "A name-lookup failure can look like a general internet outage to users because applications often depend on DNS before connecting to a service, so when DNS fails, users perceive it as a broader connectivity problem rather than a specific issue with name resolution.",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 11
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 27
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 11,
+          "distance": 0.45047527551651
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 27,
+          "distance": 0.44262754917144775
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 11,
+          "distance": 0.508065938949585
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 40,
+      "type": "paraphrased",
+      "question": "Which transport protocol would suit an online game that prefers speed over guaranteed delivery?",
+      "answer": "UDP would suit an online game that prefers speed over guaranteed delivery.\n\nSource pages: 21, 5, 37",
+      "sources": [
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 21
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 5
+        },
+        {
+          "doc": "computer_networks_rag_test.pdf",
+          "page": 37
+        }
+      ],
+      "retrieved_chunks": [
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 21,
+          "distance": 0.5054694414138794
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 5,
+          "distance": 0.5020322799682617
+        },
+        {
+          "doc_name": "computer_networks_rag_test.pdf",
+          "page_number": 37,
+          "distance": 0.49076342582702637
+        }
+      ],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 1.0,
+        "abstention": null
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": false
+    },
+    {
+      "id": 41,
+      "type": "off_topic_unrelated",
+      "question": "What is the capital city of Portugal?",
+      "answer": "I could not find the answer in the provided study material.",
+      "sources": [],
+      "retrieved_chunks": [],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.0,
+        "abstention": 1
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": null
+    },
+    {
+      "id": 42,
+      "type": "off_topic_unrelated",
+      "question": "How long should I boil an egg for a soft yolk?",
+      "answer": "I could not find the answer in the provided study material.",
+      "sources": [],
+      "retrieved_chunks": [],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.0,
+        "abstention": 1
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": null
+    },
+    {
+      "id": 43,
+      "type": "off_topic_unrelated",
+      "question": "Which cricket fielding position stands directly behind the batter?",
+      "answer": "I could not find the answer in the provided study material.",
+      "sources": [],
+      "retrieved_chunks": [],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.0,
+        "abstention": 1
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": null
+    },
+    {
+      "id": 44,
+      "type": "off_topic_unrelated",
+      "question": "Why do leaves change color in autumn?",
+      "answer": "I could not find the answer in the provided study material.",
+      "sources": [],
+      "retrieved_chunks": [],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.0,
+        "abstention": 1
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": null
+    },
+    {
+      "id": 45,
+      "type": "off_topic_near_topic",
+      "question": "How does DBSCAN use density to form clusters?",
+      "answer": "I could not find the answer in the provided study material.",
+      "sources": [],
+      "retrieved_chunks": [],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.0,
+        "abstention": 1
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": null
+    },
+    {
+      "id": 46,
+      "type": "off_topic_near_topic",
+      "question": "How does the Expectation-Maximization algorithm fit a Gaussian Mixture Model?",
+      "answer": "I could not find the answer in the provided study material.",
+      "sources": [],
+      "retrieved_chunks": [],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.0,
+        "abstention": 1
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": null
+    },
+    {
+      "id": 47,
+      "type": "off_topic_near_topic",
+      "question": "How does OSPF use Dijkstra's algorithm to compute shortest paths?",
+      "answer": "I could not find the answer in the provided study material.",
+      "sources": [],
+      "retrieved_chunks": [],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.0,
+        "abstention": 1
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": null
+    },
+    {
+      "id": 48,
+      "type": "off_topic_near_topic",
+      "question": "Which cipher suites does TLS 1.3 support?",
+      "answer": "I could not find the answer in the provided study material.",
+      "sources": [],
+      "retrieved_chunks": [],
+      "scores": {
+        "faithfulness": 1,
+        "correctness": 0.0,
+        "abstention": 1
+      },
+      "judge_cache_hit": false,
+      "answer_cache_hit": null
+    }
+  ]
+}
